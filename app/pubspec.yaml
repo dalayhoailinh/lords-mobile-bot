@@ -1,0 +1,23 @@
+name: app
+description: "Client Lords Mobile PC của Lĩnh: đăng nhập, giữ phiên, xem nhiều tài khoản."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  equatable: ^3.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.2
+  get_it: ^9.3.0
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
